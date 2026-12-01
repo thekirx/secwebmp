@@ -1,0 +1,14 @@
+.DS_Store
+/CSSECDV MP/build/
+/CSSECDV MP/dist/
+/CSSECDV MP/nbproject/private/
+/CSSECDV MP/*.db-shm
+/CSSECDV MP/*.db-wal
+/CSSECDV MP/sqlite-jdbc-3.41.2.2.jar
+/CSSECDV MP/sqlite3
+/CSSECDV MP/sqlite3.exe
+/CSSECDV MP/sqlite3_analyzer
+/CSSECDV MP/sqlite3_analyzer.exe
+/CSSECDV MP/sqldiff
+/CSSECDV MP/sqldiff.exe
+/CSSECDV_MP_Submission.zip
